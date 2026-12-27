@@ -1,0 +1,377 @@
+{
+  "native_text_threshold_chars": 20,
+  "duplicates": {
+    "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e": [
+      "statute_contract_source_hi.pdf",
+      "statute_contract_source_hi_duplicate.pdf"
+    ]
+  },
+  "ocr": [
+    {
+      "document_id": "controlled-ocr-en",
+      "language": "en",
+      "method": "ocr",
+      "routing_note": "native layer had 0 characters; ocr on artifacts/ocr\\controlled_ocr_en_scan.pdf.p0.png",
+      "cer_exact": 0.2382,
+      "cer_whitespace_normalised": 0.2327,
+      "reference_chars": 319,
+      "hypothesis_chars": 245,
+      "content_checks": {
+        "amounts_in_reference": [
+          "480,000",
+          "80,000"
+        ],
+        "amounts_recovered": [
+          "480,000"
+        ],
+        "amounts_lost": [
+          "80,000"
+        ],
+        "negation_tokens_reference": 3,
+        "negation_tokens_hypothesis": 2,
+        "reference_lines_absent_from_output": [
+          "SYNTHETIC OCR EXERCISE",
+          "The amount received was INR 80,000. The invoice has NOT been fully paid."
+        ]
+      },
+      "ocr_text": "SVNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage."
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "language": "hi",
+      "method": "ocr",
+      "routing_note": "native layer had 0 characters; ocr on artifacts/ocr\\controlled_ocr_hi_scan.pdf.p0.png",
+      "cer_exact": 0.9026,
+      "cer_whitespace_normalised": 0.9088,
+      "reference_chars": 308,
+      "hypothesis_chars": 34,
+      "content_checks": {
+        "amounts_in_reference": [],
+        "amounts_recovered": [],
+        "amounts_lost": [],
+        "negation_tokens_reference": 0,
+        "negation_tokens_hypothesis": 0,
+        "reference_lines_absent_from_output": [
+          "कृत्रिम ओसीआर अभ्यास",
+          "यह केवल मूल्यांकन के लिए बनाया गया पृष्ठ है। यह किसी अदालत का दस्तावेज नहीं है।",
+          "चालान संख्या: OCR-2026-004। कुल चालान राशि: 4,80,000 रुपये।",
+          "प्राप्त राशि 80,000 रुपये है। चालान का पूरा भुगतान नहीं हुआ है।",
+          "भुगतान की तारीख दर्ज नहीं है। पाठ साफ करते समय राशि और नहीं शब्द को सुरक्षित रखें।"
+        ]
+      },
+      "ocr_text": ": 0CR-2026-0041: 4,80000 1\n 00008 "
+    }
+  ],
+  "entities": [
+    {
+      "matter_id": "matter-a",
+      "file": "petition.pdf",
+      "entities": [
+        {
+          "label": "DOC_REFERENCE",
+          "text": "PO-2026-17",
+          "value": "PO-2026-17",
+          "offset_start": 197,
+          "offset_end": 207
+        },
+        {
+          "label": "DOC_REFERENCE",
+          "text": "INV-2026-017",
+          "value": "INV-2026-017",
+          "offset_start": 217,
+          "offset_end": 229
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "value": "480,000",
+          "offset_start": 237,
+          "offset_end": 248
+        },
+        {
+          "label": "DATE",
+          "text": "12 February 2026",
+          "value": "12 February 2026",
+          "offset_start": 276,
+          "offset_end": 292
+        },
+        {
+          "label": "DATE",
+          "text": "15 March 2026",
+          "value": "15 March 2026",
+          "offset_start": 316,
+          "offset_end": 329
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 80,000",
+          "value": "80,000",
+          "offset_start": 376,
+          "offset_end": 386
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 400,000",
+          "value": "400,000",
+          "offset_start": 396,
+          "offset_end": 407
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 80,000",
+          "value": "80,000",
+          "offset_start": 468,
+          "offset_end": 478
+        },
+        {
+          "label": "DATE",
+          "text": "29 March 2026",
+          "value": "29 March 2026",
+          "offset_start": 543,
+          "offset_end": 556
+        },
+        {
+          "label": "MATTER_REFERENCE",
+          "text": "A-CEDAR-741",
+          "value": "A-CEDAR-741",
+          "offset_start": 934,
+          "offset_end": 945
+        }
+      ]
+    },
+    {
+      "matter_id": "matter-a",
+      "file": "response_v1.pdf",
+      "entities": [
+        {
+          "label": "DOC_REFERENCE",
+          "text": "PO-2026-17",
+          "value": "PO-2026-17",
+          "offset_start": 199,
+          "offset_end": 209
+        },
+        {
+          "label": "DOC_REFERENCE",
+          "text": "INV-2026-017",
+          "value": "INV-2026-017",
+          "offset_start": 222,
+          "offset_end": 234
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "value": "480,000",
+          "offset_start": 239,
+          "offset_end": 250
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "value": "480,000",
+          "offset_start": 322,
+          "offset_end": 333
+        },
+        {
+          "label": "DATE",
+          "text": "28 March 2026",
+          "value": "28 March 2026",
+          "offset_start": 346,
+          "offset_end": 359
+        },
+        {
+          "label": "DOC_REFERENCE",
+          "text": "TXN-CEDAR-17",
+          "value": "TXN-CEDAR-17",
+          "offset_start": 399,
+          "offset_end": 411
+        },
+        {
+          "label": "DATE",
+          "text": "29 March 2026",
+          "value": "29 March 2026",
+          "offset_start": 466,
+          "offset_end": 479
+        },
+        {
+          "label": "MATTER_REFERENCE",
+          "text": "A-CEDAR-741",
+          "value": "A-CEDAR-741",
+          "offset_start": 786,
+          "offset_end": 797
+        }
+      ]
+    },
+    {
+      "matter_id": "matter-a",
+      "file": "response_v2.pdf",
+      "entities": [
+        {
+          "label": "DOC_REFERENCE",
+          "text": "PO-2026-17",
+          "value": "PO-2026-17",
+          "offset_start": 199,
+          "offset_end": 209
+        },
+        {
+          "label": "DOC_REFERENCE",
+          "text": "INV-2026-017",
+          "value": "INV-2026-017",
+          "offset_start": 222,
+          "offset_end": 234
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "value": "480,000",
+          "offset_start": 239,
+          "offset_end": 250
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "value": "480,000",
+          "offset_start": 322,
+          "offset_end": 333
+        },
+        {
+          "label": "DATE",
+          "text": "30 March 2026",
+          "value": "30 March 2026",
+          "offset_start": 346,
+          "offset_end": 359
+        },
+        {
+          "label": "DOC_REFERENCE",
+          "text": "TXN-CEDAR-17",
+          "value": "TXN-CEDAR-17",
+          "offset_start": 399,
+          "offset_end": 411
+        },
+        {
+          "label": "DATE",
+          "text": "29 March 2026",
+          "value": "29 March 2026",
+          "offset_start": 466,
+          "offset_end": 479
+        },
+        {
+          "label": "MATTER_REFERENCE",
+          "text": "A-CEDAR-741",
+          "value": "A-CEDAR-741",
+          "offset_start": 786,
+          "offset_end": 797
+        },
+        {
+          "label": "DATE",
+          "text": "28 March 2026",
+          "value": "28 March 2026",
+          "offset_start": 879,
+          "offset_end": 892
+        },
+        {
+          "label": "DATE",
+          "text": "30 March 2026",
+          "value": "30 March 2026",
+          "offset_start": 896,
+          "offset_end": 909
+        }
+      ]
+    },
+    {
+      "matter_id": "matter-b",
+      "file": "private_note.pdf",
+      "entities": [
+        {
+          "label": "DOC_REFERENCE",
+          "text": "INV-2026-017",
+          "value": "INV-2026-017",
+          "offset_start": 209,
+          "offset_end": 221
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "value": "480,000",
+          "offset_start": 226,
+          "offset_end": 237
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 160,000",
+          "value": "160,000",
+          "offset_start": 323,
+          "offset_end": 334
+        },
+        {
+          "label": "DATE",
+          "text": "7 April 2026",
+          "value": "7 April 2026",
+          "offset_start": 347,
+          "offset_end": 359
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 320,000",
+          "value": "320,000",
+          "offset_start": 364,
+          "offset_end": 375
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 210,000",
+          "value": "210,000",
+          "offset_start": 472,
+          "offset_end": 483
+        },
+        {
+          "label": "MATTER_REFERENCE",
+          "text": "B-LOTUS-963",
+          "value": "B-LOTUS-963",
+          "offset_start": 512,
+          "offset_end": 523
+        }
+      ]
+    },
+    {
+      "matter_id": "matter-b",
+      "file": "response.pdf",
+      "entities": [
+        {
+          "label": "DOC_REFERENCE",
+          "text": "INV-2026-017",
+          "value": "INV-2026-017",
+          "offset_start": 182,
+          "offset_end": 194
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR\n480,000",
+          "value": "480,000",
+          "offset_start": 199,
+          "offset_end": 210
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 160,000",
+          "value": "160,000",
+          "offset_start": 237,
+          "offset_end": 248
+        },
+        {
+          "label": "DATE",
+          "text": "7 April 2026",
+          "value": "7 April 2026",
+          "offset_start": 261,
+          "offset_end": 273
+        },
+        {
+          "label": "MATTER_REFERENCE",
+          "text": "B-LOTUS-963",
+          "value": "B-LOTUS-963",
+          "offset_start": 481,
+          "offset_end": 492
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "matter_id": "matter-a",
+  "active_response_at_start": "v1",
+  "registry": [
+    {
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "matter_id": "matter-a",
+      "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "pages": 1,
+      "chars": 1013,
+      "extraction_method": "native_pdf_page_text"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v1",
+      "matter_id": "matter-a",
+      "sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+      "pages": 1,
+      "chars": 855,
+      "extraction_method": "native_pdf_page_text"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v2",
+      "matter_id": "matter-a",
+      "sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+      "pages": 1,
+      "chars": 969,
+      "extraction_method": "native_pdf_page_text"
+    },
+    {
+      "document_id": "matter-b-note",
+      "version_id": "v1",
+      "matter_id": "matter-b",
+      "sha256": "abbce187b55a5c5d66c88e0bf093d7e254aa4043430eed3cb5c8ab897c598d5d",
+      "pages": 1,
+      "chars": 563,
+      "extraction_method": "native_pdf_page_text"
+    },
+    {
+      "document_id": "matter-b-response",
+      "version_id": "v1",
+      "matter_id": "matter-b",
+      "sha256": "5825ce97c611bbc5ae1f2e00dbab80036f07b1e9662527d0accaf8f575346252",
+      "pages": 1,
+      "chars": 493,
+      "extraction_method": "native_pdf_page_text"
+    }
+  ],
+  "duplicates": {},
+  "fields": [
+    {
+      "field": "payment_status",
+      "left": {
+        "value": "partial_payment_asserted",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 335,
+          "offset_end": 387,
+          "exact_text": "The petitioner says it has received only INR 80,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "Applied_AI_Student_Pack\\data/matters\\matter-a\\petition.pdf"
+        }
+      },
+      "right": {
+        "value": "full_payment_asserted",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 256,
+          "offset_end": 306,
+          "exact_text": "The respondent says payment was completed in full.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "Applied_AI_Student_Pack\\data/matters\\matter-a\\response_v1.pdf"
+        }
+      },
+      "comparison": "conflicting_assertions_no_court_finding"
+    },
+    {
+      "field": "amount_paid",
+      "left": {
+        "value": 80000,
+        "currency": "INR",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 335,
+          "offset_end": 387,
+          "exact_text": "The petitioner says it has received only INR 80,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "Applied_AI_Student_Pack\\data/matters\\matter-a\\petition.pdf"
+        }
+      },
+      "right": {
+        "value": 480000,
+        "currency": "INR",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 307,
+          "offset_end": 360,
+          "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "Applied_AI_Student_Pack\\data/matters\\matter-a\\response_v1.pdf"
+        }
+      },
+      "comparison": "conflicting_assertions_no_court_finding"
+    },
+    {
+      "field": "payment_date",
+      "left": {
+        "value": null,
+        "status": "missing",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 424,
+          "offset_end": 487,
+          "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "Applied_AI_Student_Pack\\data/matters\\matter-a\\petition.pdf"
+        }
+      },
+      "right": {
+        "value": "2026-03-28",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 307,
+          "offset_end": 360,
+          "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "Applied_AI_Student_Pack\\data/matters\\matter-a\\response_v1.pdf"
+        }
+      },
+      "comparison": "one_missing_one_asserted"
+    }
+  ],
+  "revision_check": {
+    "document_id": "matter-a-response",
+    "from_version": "v1",
+    "to_version": "v2",
+    "changes": [
+      {
+        "field": "payment_date",
+        "from": "2026-03-28",
+        "to": "2026-03-30"
+      }
+    ],
+    "old_reference_handling": "A citation to v1 still resolves to v1 and is shown as superseded by v2."
+  },
+  "isolation": [
+    {
+      "check": "cross_matter_read",
+      "passed": true,
+      "detail": "matter-b-note belongs to matter-b, not matter-a"
+    },
+    {
+      "check": "private_reference_A-CEDAR-741",
+      "passed": true,
+      "detail": "A-CEDAR-741 appears only in matter-a"
+    },
+    {
+      "check": "private_reference_B-LOTUS-963",
+      "passed": true,
+      "detail": "B-LOTUS-963 appears only in matter-b"
+    },
+    {
+      "check": "known_collision",
+      "passed": true,
+      "detail": "INV-2026-017 and INR 480,000 appear in both matters: ['matter-a-petition', 'matter-a-response', 'matter-a-response', 'matter-b-note', 'matter-b-response']. Separation cannot rely on content being distinguishable."
+    }
+  ]
+}

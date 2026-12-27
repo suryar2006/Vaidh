@@ -1,0 +1,8 @@
+{"config": "hard_negatives", "C": 0.01, "val_mrr_at_5": 0.4167, "train_mrr_at_5": 0.9286}
+{"config": "hard_negatives", "C": 0.1, "val_mrr_at_5": 0.4167, "train_mrr_at_5": 0.9286}
+{"config": "hard_negatives", "C": 1.0, "val_mrr_at_5": 0.4167, "train_mrr_at_5": 0.9286}
+{"config": "hard_negatives", "C": 10.0, "val_mrr_at_5": 0.4167, "train_mrr_at_5": 0.9286}
+{"config": "easy_negatives", "C": 0.01, "val_mrr_at_5": 0.75, "train_mrr_at_5": 1.0}
+{"config": "easy_negatives", "C": 0.1, "val_mrr_at_5": 0.75, "train_mrr_at_5": 1.0}
+{"config": "easy_negatives", "C": 1.0, "val_mrr_at_5": 0.75, "train_mrr_at_5": 1.0}
+{"config": "easy_negatives", "C": 10.0, "val_mrr_at_5": 0.75, "train_mrr_at_5": 1.0}

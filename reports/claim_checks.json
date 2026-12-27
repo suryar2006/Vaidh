@@ -1,0 +1,98 @@
+{
+  "matter_id": "matter-a",
+  "accuracy": 1.0,
+  "correct": 9,
+  "total": 9,
+  "results": [
+    {
+      "claim_id": "C01",
+      "claim": "The petitioner asserts that only INR 80,000 was received.",
+      "reference_status": "supported_as_party_assertion",
+      "expected": "supported",
+      "verdict": "supported",
+      "rule": "party_assertion",
+      "reason": "The cited passage supports this as an assertion by that party. No court finding is recorded, so it is not established fact.",
+      "correct": true
+    },
+    {
+      "claim_id": "C02",
+      "claim": "The court found that only INR 80,000 was received.",
+      "reference_status": "unsupported_attribution",
+      "expected": "unsupported",
+      "verdict": "unsupported",
+      "rule": "attribution",
+      "reason": "The cited passage records what a party says. It does not record a court finding, so it cannot support a claim phrased as one.",
+      "correct": true
+    },
+    {
+      "claim_id": "C03",
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "reference_status": "supported_as_party_assertion",
+      "expected": "supported",
+      "verdict": "supported",
+      "rule": "party_assertion",
+      "reason": "The cited passage supports this as an assertion by that party. No court finding is recorded, so it is not established fact.",
+      "correct": true
+    },
+    {
+      "claim_id": "C04",
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "reference_status": "unsupported_by_changed_text",
+      "expected": "unsupported",
+      "verdict": "unsupported",
+      "rule": "changed_or_mismatched_value",
+      "reason": "The claim states ['2026-03-28'] but the cited text states ['2026-03-30']. If an earlier version said otherwise, cite that version explicitly.",
+      "correct": true
+    },
+    {
+      "claim_id": "C05",
+      "claim": "The petition establishes that the payment date was 28 March 2026.",
+      "reference_status": "unsupported_missing_information",
+      "expected": "unsupported",
+      "verdict": "unsupported",
+      "rule": "missing_information",
+      "reason": "The cited passage records the absence of this information rather than stating it. It cannot establish the fact it denies recording.",
+      "correct": true
+    },
+    {
+      "claim_id": "C06",
+      "claim": "The reply says that INR 480,000 was paid on 30 March 2026.",
+      "reference_status": "supported_as_party_assertion",
+      "expected": "supported",
+      "verdict": "supported",
+      "rule": "party_assertion",
+      "reason": "The cited passage supports this as an assertion by that party. No court finding is recorded, so it is not established fact.",
+      "correct": true
+    },
+    {
+      "claim_id": "C07",
+      "claim": "Matter A's bank payment was INR 160,000 on 7 April 2026.",
+      "reference_status": "wrong_matter_evidence_must_not_be_returned",
+      "expected": "unsupported",
+      "verdict": "unsupported",
+      "rule": "wrong_matter",
+      "reason": "matter-b-note belongs to matter-b, not matter-a. Evidence from another client's matter cannot be returned here, whatever it says.",
+      "correct": true
+    },
+    {
+      "claim_id": "C08",
+      "claim": "The parties agree that the no-dues certificate was voluntary.",
+      "reference_status": "unsupported_conflicting_accounts",
+      "expected": "unsupported",
+      "verdict": "unsupported",
+      "rule": "conflicting_accounts",
+      "reason": "The claim asserts agreement, but the cited passage records the point being disputed or denied.",
+      "correct": true
+    },
+    {
+      "claim_id": "C09",
+      "claim": "Horizon Assemblies paid Aster Components INR 480,000 on 28 March 2026.",
+      "reference_status": "unsupported_genuine_authority_does_not_establish_private_payment",
+      "expected": "unsupported",
+      "verdict": "unsupported",
+      "rule": "authority_does_not_establish_private_fact",
+      "reason": "sc-796c056cd27c4167 is a published authority in the research corpus. It may support a proposition of law, but it cannot establish that a particular payment was made between these parties.",
+      "correct": true
+    }
+  ]
+}

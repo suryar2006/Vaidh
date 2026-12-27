@@ -1,0 +1,1196 @@
+{
+  "graph_records": [
+    "sc-2438a5933b0f5db1",
+    "sc-26aa2adfaf277f30",
+    "sc-796c056cd27c4167",
+    "sc-7e4e483983b04ca5",
+    "sc-8fcec41b4f558d04",
+    "sc-a2ed0c333c005b26",
+    "sc-abaf0e20b5b849c1",
+    "sc-b054af6aaabcea54",
+    "sc-c42275c1de924a19",
+    "sc-d49d61fc4803b680",
+    "sc-f779aac6b4d00d4a",
+    "statute-arbitration-extract",
+    "statute-contract-extract",
+    "statute-limitation-extract"
+  ],
+  "node_count": 33,
+  "edge_count": 40,
+  "edges": [
+    {
+      "source": "section:contract:70",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 448,
+        "offset_end": 541,
+        "exact_text": "70.Obligation of person enjoying benefit of non-gratuitous act.—Where a person lawfully does"
+      }
+    },
+    {
+      "source": "section:contract:71",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 1088,
+        "offset_end": 1183,
+        "exact_text": "71.Responsibility of finder of goods.—A person who finds goods belonging to another, and takes"
+      }
+    },
+    {
+      "source": "section:contract:72",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 1260,
+        "offset_end": 1347,
+        "exact_text": "72. Liability of person to whom money is paid, or thing delivered, by mistake or under"
+      }
+    },
+    {
+      "source": "section:contract:73",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 1996,
+        "offset_end": 2086,
+        "exact_text": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been"
+      }
+    },
+    {
+      "source": "section:contract:1",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 3159,
+        "offset_end": 3342,
+        "exact_text": "1. As to suits by minors under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882"
+      }
+    },
+    {
+      "source": "section:contract:2",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 3365,
+        "offset_end": 3396,
+        "exact_text": "2. See ss. 151 and 152, infra."
+      }
+    },
+    {
+      "source": "section:contract:74",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 11960,
+        "offset_end": 12052,
+        "exact_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has"
+      }
+    },
+    {
+      "source": "section:contract:1",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 13908,
+        "offset_end": 14034,
+        "exact_text": "1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74."
+      }
+    },
+    {
+      "source": "section:contract:2",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 14035,
+        "offset_end": 14089,
+        "exact_text": "2. Subs. by the A.O. 1937, for “Government of India”."
+      }
+    },
+    {
+      "source": "section:contract:3",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 14090,
+        "offset_end": 14146,
+        "exact_text": "3. Subs. by the A.O. 1950, for “Provincial Government”."
+      }
+    },
+    {
+      "source": "section:contract:75",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 15444,
+        "offset_end": 15535,
+        "exact_text": "75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully"
+      }
+    },
+    {
+      "source": "section:contract:1",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 17515,
+        "offset_end": 17607,
+        "exact_text": "1. Added by Act 6 of 1899, s. 4."
+      }
+    },
+    {
+      "source": "section:arbitration:3",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 591,
+        "offset_end": 674,
+        "exact_text": "3. Receipt of written communications.—(1) Unless otherwise agreed by the parties,—"
+      }
+    },
+    {
+      "source": "section:arbitration:4",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 1415,
+        "offset_end": 1469,
+        "exact_text": "4. Waiver of right to object.—A party who knows that—"
+      }
+    },
+    {
+      "source": "section:arbitration:5",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 1880,
+        "offset_end": 1976,
+        "exact_text": "5. Extent of judicial intervention.—Notwithstanding anything contained in any other law for the"
+      }
+    },
+    {
+      "source": "section:arbitration:6",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 2111,
+        "offset_end": 2209,
+        "exact_text": "6. Administrative assistance.—In order to facilitate the conduct of the arbitral proceedings, the"
+      }
+    },
+    {
+      "source": "section:arbitration:7",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 2393,
+        "offset_end": 2487,
+        "exact_text": "7. Arbitration agreement.—(1) In this Part, “arbitration agreement” means an agreement by the"
+      }
+    },
+    {
+      "source": "section:arbitration:1",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 3134,
+        "offset_end": 3190,
+        "exact_text": "1. Ins. by Act 3 of 2016, s. 3 (w. e. f. 23-10-2015)."
+      }
+    },
+    {
+      "source": "section:arbitration:8",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 3587,
+        "offset_end": 3677,
+        "exact_text": "8. Power to refer parties to arbitration where there is an arbitration agreement.—1[(1) A"
+      }
+    },
+    {
+      "source": "section:arbitration:1",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 6626,
+        "offset_end": 6704,
+        "exact_text": "1. Subs. by Act 3 of 2016, s. 4, for sub-section (1) (w. e. f. 23-10-2015)."
+      }
+    },
+    {
+      "source": "section:arbitration:2",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 6705,
+        "offset_end": 6749,
+        "exact_text": "2. Ins. by s. 4, ibid. (w.e.f. 23-10-2015)."
+      }
+    },
+    {
+      "source": "section:limitation:18",
+      "relation": "defined_in",
+      "target": "doc:statute-limitation-extract",
+      "evidence": {
+        "document_id": "statute-limitation-extract",
+        "offset_start": 1708,
+        "offset_end": 1800,
+        "exact_text": "18. Effect of acknowledgment in writing.—(1) Where, before the expiration of the prescribed"
+      }
+    },
+    {
+      "source": "section:limitation:19",
+      "relation": "defined_in",
+      "target": "doc:statute-limitation-extract",
+      "evidence": {
+        "document_id": "statute-limitation-extract",
+        "offset_start": 3149,
+        "offset_end": 3244,
+        "exact_text": "19. Effect of payment on account of debt or of interest on legacy.—Where payment on account of"
+      }
+    },
+    {
+      "source": "doc:sc-2438a5933b0f5db1",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 48457,
+        "offset_end": 48677,
+        "exact_text": "earned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the los"
+      }
+    },
+    {
+      "source": "doc:sc-2438a5933b0f5db1",
+      "relation": "cites_section",
+      "target": "section:contract:73",
+      "evidence": {
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 56221,
+        "offset_end": 56441,
+        "exact_text": "ay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and"
+      }
+    },
+    {
+      "source": "doc:sc-2438a5933b0f5db1",
+      "relation": "cites_section",
+      "target": "section:contract:70",
+      "evidence": {
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 63547,
+        "offset_end": 63767,
+        "exact_text": "eld by this Court that forfeiture of earnest money under a contract for sale of property does not fall within Section 70 of the Contract Act, if the amount is reasonable, because the forfeiture of a reasonable sum paid a"
+      }
+    },
+    {
+      "source": "doc:sc-26aa2adfaf277f30",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-26aa2adfaf277f30",
+        "offset_start": 2989,
+        "offset_end": 3209,
+        "exact_text": "posited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh"
+      }
+    },
+    {
+      "source": "doc:sc-796c056cd27c4167",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-796c056cd27c4167",
+        "offset_start": 22977,
+        "offset_end": 23197,
+        "exact_text": "deemed cancelled. The covenant for forfeiture of Rs. 24,000/- is manifestly a stipulation by way of penalty. Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the"
+      }
+    },
+    {
+      "source": "doc:sc-7e4e483983b04ca5",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-7e4e483983b04ca5",
+        "offset_start": 10186,
+        "offset_end": 10406,
+        "exact_text": "security for guaranteeing due performance of the contracts.Such deposits cannot be regarded as earnest money. Section 74 of the Contract Act provides: \"When a contract has been broken, if a sum is named in the contract a"
+      }
+    },
+    {
+      "source": "doc:sc-a2ed0c333c005b26",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-a2ed0c333c005b26",
+        "offset_start": 32987,
+        "offset_end": 33207,
+        "exact_text": "ing of the Division Bench on this aspect is hereby reversed.  30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the prope"
+      }
+    },
+    {
+      "source": "doc:sc-a2ed0c333c005b26",
+      "relation": "cites_section",
+      "target": "section:contract:73",
+      "evidence": {
+        "document_id": "sc-a2ed0c333c005b26",
+        "offset_start": 35942,
+        "offset_end": 36162,
+        "exact_text": "Contract Act, 1872 which reads \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract and compensati"
+      }
+    },
+    {
+      "source": "doc:sc-abaf0e20b5b849c1",
+      "relation": "cites_section",
+      "target": "section:arbitration:8",
+      "evidence": {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "offset_start": 8048,
+        "offset_end": 8268,
+        "exact_text": "C.A. No. 791 / 2021 decided on 02.03.2021.  Some of these provisions have been held to be mandatory, such as Sections 8 and 34(3); while others like Section 34(6) have been held to be directory2.  8. Contemporaneous wit"
+      }
+    },
+    {
+      "source": "doc:sc-abaf0e20b5b849c1",
+      "relation": "cites_section",
+      "target": "section:arbitration:7",
+      "evidence": {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "offset_start": 24366,
+        "offset_end": 24586,
+        "exact_text": "ion 11(9) of the 1996 Act. 11 (2005) 8 SCC 618.  decide whether there is an arbitration agreement in terms of Section 7, before exercising the default power for making the appointment of the arbitrator. The scope of powe"
+      }
+    },
+    {
+      "source": "doc:sc-2438a5933b0f5db1",
+      "relation": "cites_case",
+      "target": "doc:sc-796c056cd27c4167",
+      "evidence": {
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 56232,
+        "offset_end": 56752,
+        "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+      }
+    },
+    {
+      "source": "doc:sc-26aa2adfaf277f30",
+      "relation": "cites_case",
+      "target": "doc:sc-796c056cd27c4167",
+      "evidence": {
+        "document_id": "sc-26aa2adfaf277f30",
+        "offset_start": 2944,
+        "offset_end": 3464,
+        "exact_text": "of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the I"
+      }
+    },
+    {
+      "source": "doc:sc-7e4e483983b04ca5",
+      "relation": "cites_case",
+      "target": "doc:sc-796c056cd27c4167",
+      "evidence": {
+        "document_id": "sc-7e4e483983b04ca5",
+        "offset_start": 2287,
+        "offset_end": 2807,
+        "exact_text": "the contract the party in breach has undertaken to pay a sum of money or to forfeit a sum of money which he has already paid to the party complaining of a breach of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayachi,  (1913) LL.R. 38 Mad. 178, Singer Manufacturing Co. v. Raja Prosad, (1909) I.L.R. 36 Cal. 960 and Manian Patter v. Madras Railway Company, (1906)"
+      }
+    },
+    {
+      "source": "doc:sc-a2ed0c333c005b26",
+      "relation": "cites_case",
+      "target": "doc:sc-796c056cd27c4167",
+      "evidence": {
+        "document_id": "sc-a2ed0c333c005b26",
+        "offset_start": 36210,
+        "offset_end": 36730,
+        "exact_text": "non-fulfillment of a contract after such party rightfully rescinds such contract. It is important to note that like Sections 73 and 75, compensation is payable for breach of contract under Section 74 only where damage or loss is caused by such breach.  34. In Fateh Chand v. Balkishan Das, 1964 SCR (1) 515, this Court held: \"The section is clearly an attempt to eliminate the somewhat elaborate refinements made under the English common law in distinguishing between stipulations providing for payment of liquidated dam"
+      }
+    },
+    {
+      "source": "doc:sc-a2ed0c333c005b26",
+      "relation": "cites_case",
+      "target": "doc:sc-d49d61fc4803b680",
+      "evidence": {
+        "document_id": "sc-a2ed0c333c005b26",
+        "offset_start": 1179,
+        "offset_end": 1699,
+        "exact_text": "Scheduled Bank as \"good for payment for three months\" in favour of the Delhi Development Authority. If the earnest money is not paid, the auction held in respect of that plot will be cancelled. (iii) The highest bid shall be subject to the acceptance of Vice-Chairman, DDA or such other officer(s) as may be authorized by him on his behalf. The highest bid may be rejected without assigning any reason. (iv) In case of default, breach or non-compliance of any of the terms and conditions of the auction or mis -represen"
+      }
+    },
+    {
+      "source": "doc:sc-abaf0e20b5b849c1",
+      "relation": "cites_case",
+      "target": "doc:sc-d49d61fc4803b680",
+      "evidence": {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "offset_start": 12857,
+        "offset_end": 13377,
+        "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+      }
+    },
+    {
+      "source": "doc:sc-b054af6aaabcea54",
+      "relation": "cites_case",
+      "target": "doc:sc-d49d61fc4803b680",
+      "evidence": {
+        "document_id": "sc-b054af6aaabcea54",
+        "offset_start": 1341,
+        "offset_end": 1861,
+        "exact_text": "m 07.12.2004. During his tenure as EE, one Ramjee Power Construction Limited (hereinafter “RPCL”) was awarded a contract of work under APDRP vide work order dated 27.01.2005. On account of delay in execution of the work and to resolve the said issue, the then Chairman JSEB, Mr. Shivendu, convened a meeting on  21.12.2006, wherein he orally instructed Mr. R.P. Agarwal, the then Chief Engineer (“CE”), to place the agenda for next board  meeting for termination of the contract of M/s RPCL. Prior to convening of the ne"
+      }
+    }
+  ],
+  "ambiguous_mentions_excluded": [
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "28",
+      "offset_start": 1130,
+      "reason": "no Act named within the window",
+      "exact_text": "counsel Mr. Ashok Desai appearing for the appellant submitted that in case where there is clear violation of Sections 28 to 31 of the Act or the terms of the Contract between the parties, the said award can be and is re"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 1312,
+      "reason": "no Act named within the window",
+      "exact_text": "rties, the said award can be and is required to be set aside by the Court while exercising jurisdiction under Section 34 of the Act. Mr. Dushyant Dave, learned senior counsel appearing on behalf of respondent - company s"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 1497,
+      "reason": "no Act named within the window",
+      "exact_text": "on behalf of respondent - company submitted to the contrary and contended that the Court's jurisdiction under Section 34 is limited and the award could be set aside mainly on the ground that the same is in conflict with"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 1890,
+      "reason": "no Act named within the window",
+      "exact_text": "law, the Court can set aside the award. For deciding this controversy, we would refer to the relevant part of Section 34 which reads as under:- \"34. Application for setting aside arbitral award -  (1) Recourse to a court"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "75",
+      "offset_start": 3938,
+      "reason": "no Act named within the window",
+      "exact_text": "icy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clau"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "81",
+      "offset_start": 3952,
+      "reason": "no Act named within the window",
+      "exact_text": "f the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clauses (i) to (iv"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 4089,
+      "reason": "no Act named within the window",
+      "exact_text": "e, it is not necessary to refer to the scope of self explanatory Clauses (i) to (iv) of sub-section (2)(a) of Section 34 of the Act and it does not require elaborate discussion. However, clause (v) of sub-section 2(a) an"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "2",
+      "offset_start": 5681,
+      "reason": "no Act named within the window",
+      "exact_text": "no such agreement then it should be in accordance with the procedure prescribed in the Part-I of the Act i.e. Sections 2 to 43. At the same time, agreement for composition of arbitral tribunal or arbitral procedure shoul"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "18",
+      "offset_start": 5956,
+      "reason": "no Act named within the window",
+      "exact_text": "m which parties cannot derogate. Chapter V of Part-I of the Act provides for conduct of arbitral proceedings. Section 18 mandates that parties to the arbitral proceedings shall be treated with equality and each party sha"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "19",
+      "offset_start": 6116,
+      "reason": "no Act named within the window",
+      "exact_text": "roceedings shall be treated with equality and each party shall be given full opportunity to present his case. Section 19 specifically provides that arbitral tribunal is not bound by the Code of Civil Procedure, 1908 or t"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "20",
+      "offset_start": 6663,
+      "reason": "no Act named within the window",
+      "exact_text": "wer includes the power to determine the admissibility, relevance, the materiality and weight of any evidence. Sections 20, 21 and 22 deal with place of arbitration, commencement of arbitral proceedings and language respe"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "23",
+      "offset_start": 6794,
+      "reason": "no Act named within the window",
+      "exact_text": "2 deal with place of arbitration, commencement of arbitral proceedings and language respectively. Thereafter, Sections 23, 24 and 25 deal with statements of claim and defence, hearings and written proceedings and procedu"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "24",
+      "offset_start": 6986,
+      "reason": "no Act named within the window",
+      "exact_text": "tten proceedings and procedure to be followed in case of default of a party. At this stage, we would refer to Section 24 which is as under:- \"24. Hearings and written proceedings- (1) Unless otherwise agreed by the parti"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "28",
+      "offset_start": 8153,
+      "reason": "no Act named within the window",
+      "exact_text": "th making of arbitral award and termination of proceedings. Relevant Sections which require consideration are Sections 28 and 31. Sections 28 and 31 read as under:- \"28. Rules applicable to substance of dispute-  (1) Whe"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "28",
+      "offset_start": 8173,
+      "reason": "no Act named within the window",
+      "exact_text": "l award and termination of proceedings. Relevant Sections which require consideration are Sections 28 and 31. Sections 28 and 31 read as under:- \"28. Rules applicable to substance of dispute-  (1) Where the place of arbi"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "90",
+      "offset_start": 12470,
+      "reason": "no Act named within the window",
+      "exact_text": "diction/power and the procedure. In Harish Chandra Bajpai v. Triloki Singh [1957 SCR 370], while dealing with Sections 90 and 92 of the Representation of the People Act, 1951 (as it stood), this Court observed thus:- \"It"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "24",
+      "offset_start": 14078,
+      "reason": "no Act named within the window",
+      "exact_text": "award could be set aside, if the arbitral tribunal has not followed the mandatory procedure prescribed under Sections 24, 28 or 31(3), which affects the rights of the parties? Under sub-section (1)(a) of Section 28 ther"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "31",
+      "offset_start": 15094,
+      "reason": "no Act named within the window",
+      "exact_text": "hether the said award could be interfered? Similarly, if the award is non-speaking one and is in violation of Section 31(3), can such award be set aside? In our view, reading Section 34 conjointly with other provisions o"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 15159,
+      "reason": "no Act named within the window",
+      "exact_text": "d is non-speaking one and is in violation of Section 31(3), can such award be set aside? In our view, reading Section 34 conjointly with other provisions of the Act, it appears that the legislative intent could not be th"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 15721,
+      "reason": "no Act named within the window",
+      "exact_text": "acted beyond its jurisdiction and thereby the award would be patently illegal which could be set aside under Section 34. The aforesaid interpretation of the clause (v) would be in conformity with the settled principle o"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 16686,
+      "reason": "no Act named within the window",
+      "exact_text": "f the Act or against the terms of the contract, it would be patently illegal, which could be interfered under Section 34. However, such failure of procedure should be patent affecting the rights of the parties. WHAT MEAN"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 16942,
+      "reason": "no Act named within the window",
+      "exact_text": "'PUBLIC POLICY OF INDIA'? The next clause which requires interpretation is clause (ii) of sub-section 2(b) of Section 34 which inter alia provides that the Court may set aside arbitral award if it is in conflict with the"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "7",
+      "offset_start": 24046,
+      "reason": "no Act named within the window",
+      "exact_text": "Further, in Renusagar Power Co. Ltd. v. General Electric Co. [1994 Supp. (1) SCC 644], this Court considered Section 7(1) of the Arbitration (Protocol and Convention) Act, 1937 which inter alia provided that a foreign a"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "7",
+      "offset_start": 24421,
+      "reason": "no Act named within the window",
+      "exact_text": "ic Policy. After elaborate discussion, the Court arrived at the conclusion that Public Policy comprehended in Section 7(1)(b)(ii) of the Foreign Awards (Recognition and Enforcement) Act, 1961 is the 'Public Policy of Ind"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "7",
+      "offset_start": 24728,
+      "reason": "no Act named within the window",
+      "exact_text": "e term 'Public Policy', the Court observed thus:- \"66. Article V(2)(b) of the New York Convention of 1958 and Section 7(1)(b)(ii) of the Foreign Awards Act do not postulate refusal of recognition and enforcement of a for"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "7",
+      "offset_start": 25207,
+      "reason": "no Act named within the window",
+      "exact_text": "is nothing to indicate that the expression \"public policy\" in Article V(2)(b) of the New York Convention and Section 7(1)(b)(ii) of the Foreign Awards Act is not used in the same sense in which it was used in Article I("
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "7",
+      "offset_start": 25357,
+      "reason": "no Act named within the window",
+      "exact_text": "s Act is not used in the same sense in which it was used in Article I(c) of the Geneva Convention of 1927 and Section 7(1) of the Protocol and Convention Act of 1937. This would mean that \"public policy\" in Section 7(1)("
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "7",
+      "offset_start": 25454,
+      "reason": "no Act named within the window",
+      "exact_text": "of 1927 and Section 7(1) of the Protocol and Convention Act of 1937. This would mean that \"public policy\" in Section 7(1)(b)(ii) has been used in a narrower sense and in order to attract to bar of public policy the enfo"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "7",
+      "offset_start": 25846,
+      "reason": "no Act named within the window",
+      "exact_text": "n awards which are governed by the principles of private international law, the expression \"public policy\" in Section 7(1)(b)(ii) of the Foreign Awards Act must necessarily be construed in the sense the doctrine of publi"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "7",
+      "offset_start": 26721,
+      "reason": "no Act named within the window",
+      "exact_text": "ndia and any violation of the said provisions would be contrary to the public policy of India as envisaged in Section 7(1)(b)(ii) of the Act.\" This Court in [Murlidhar Agarwal and another v. State of U.P. and others] [19"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 28675,
+      "reason": "no Act named within the window",
+      "exact_text": "validity of the Award is challenged before a forum prescribed under the Act. He submitted that the scheme of Section 34 which deals with setting aside the domestic arbitral award and Section 48 which deals with enforcem"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "48",
+      "offset_start": 28749,
+      "reason": "no Act named within the window",
+      "exact_text": "ct. He submitted that the scheme of Section 34 which deals with setting aside the domestic arbitral award and Section 48 which deals with enforcement of foreign award are not identical. A foreign award by definition is s"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "48",
+      "offset_start": 28920,
+      "reason": "no Act named within the window",
+      "exact_text": "not identical. A foreign award by definition is subject to double exequatur. This is recognized inter alia by Section 48 (1) and there is no parallel provision to this clause in Section 34. For this, he referred to Lord"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 28988,
+      "reason": "no Act named within the window",
+      "exact_text": "equatur. This is recognized inter alia by Section 48 (1) and there is no parallel provision to this clause in Section 34. For this, he referred to Lord Mustill & Stewart C. Boyd QC's \"Commercial Arbitration\" 2001 wherein"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "34",
+      "offset_start": 29860,
+      "reason": "no Act named within the window",
+      "exact_text": "authority under the relevant law of that country whereas in the domestic arbitration the only recourse is to Section 34. The aforesaid submission of the learned senior counsel requires to be accepted. From the judgments"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "28",
+      "offset_start": 31611,
+      "reason": "no Act named within the window",
+      "exact_text": "n award granting interest, it would be against the terms of the contract and thereby against the provision of Section 28(3) of the Act which specifically provides that \"arbitral tribunal shall decide in accordance with t"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "28",
+      "offset_start": 32164,
+      "reason": "no Act named within the window",
+      "exact_text": "such interest on the ground of equity, such award would also be in violation of sub-sections (2) and  (3) of Section 28. Section 28(2) specifically provides that arbitrator shall decide ex aequo et bono [according to wh"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "28",
+      "offset_start": 32176,
+      "reason": "no Act named within the window",
+      "exact_text": "st on the ground of equity, such award would also be in violation of sub-sections (2) and  (3) of Section 28. Section 28(2) specifically provides that arbitrator shall decide ex aequo et bono [according to what is just a"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "24",
+      "offset_start": 32557,
+      "reason": "no Act named within the window",
+      "exact_text": "h is in force in India or is passed without giving an opportunity of hearing to the parties as provided under Section 24 or without giving any reason in a case where parties have not agreed that no reasons are to be reco"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "section": "68",
+      "offset_start": 33453,
+      "reason": "no Act named within the window",
+      "exact_text": "England provides that the award can be challenged on the ground of serious irregularities mentioned therein. Section 68 reads thus: - \"68. Challenging the award: serious irregularity-  (1) A party to arbitral proceeding"
+    }
+  ],
+  "examined_path": {
+    "link": {
+      "source": "doc:sc-2438a5933b0f5db1",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 48457,
+        "offset_end": 48677,
+        "exact_text": "earned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the los"
+      }
+    },
+    "definition": {
+      "source": "section:contract:74",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 11960,
+        "offset_end": 12052,
+        "exact_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has"
+      }
+    }
+  },
+  "cases": [
+    {
+      "query_id": "Q09",
+      "method": "hybrid",
+      "filters": {
+        "court": null,
+        "document_type": "statutory_extract",
+        "decision_date_to": null
+      },
+      "graph_off": {
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "graph_on": {
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "passages_added": []
+    },
+    {
+      "query_id": "Q02",
+      "method": "hybrid",
+      "filters": {
+        "court": "Supreme Court of India",
+        "document_type": null,
+        "decision_date_to": "2005-12-31"
+      },
+      "graph_off": {
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.3333
+      },
+      "graph_on": {
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.2
+      },
+      "passages_added": [
+        {
+          "query_trigger_document": "sc-26aa2adfaf277f30",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::0-2120",
+          "link_evidence": {
+            "document_id": "sc-26aa2adfaf277f30",
+            "offset_start": 2944,
+            "offset_end": 3464,
+            "exact_text": "of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the I"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::1640-3725",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-7e4e483983b04ca5",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::3255-5257",
+          "link_evidence": {
+            "document_id": "sc-7e4e483983b04ca5",
+            "offset_start": 2287,
+            "offset_end": 2807,
+            "exact_text": "the contract the party in breach has undertaken to pay a sum of money or to forfeit a sum of money which he has already paid to the party complaining of a breach of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayachi,  (1913) LL.R. 38 Mad. 178, Singer Manufacturing Co. v. Raja Prosad, (1909) I.L.R. 36 Cal. 960 and Manian Patter v. Madras Railway Company, (1906)"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::4803-6812",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::6370-8415",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::7935-9949",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::9500-11447",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::10999-12980",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-7e4e483983b04ca5",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::12532-14597",
+          "link_evidence": {
+            "document_id": "sc-7e4e483983b04ca5",
+            "offset_start": 2287,
+            "offset_end": 2807,
+            "exact_text": "the contract the party in breach has undertaken to pay a sum of money or to forfeit a sum of money which he has already paid to the party complaining of a breach of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayachi,  (1913) LL.R. 38 Mad. 178, Singer Manufacturing Co. v. Raja Prosad, (1909) I.L.R. 36 Cal. 960 and Manian Patter v. Madras Railway Company, (1906)"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::14141-16122",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-7e4e483983b04ca5",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::15682-17601",
+          "link_evidence": {
+            "document_id": "sc-7e4e483983b04ca5",
+            "offset_start": 2287,
+            "offset_end": 2807,
+            "exact_text": "the contract the party in breach has undertaken to pay a sum of money or to forfeit a sum of money which he has already paid to the party complaining of a breach of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayachi,  (1913) LL.R. 38 Mad. 178, Singer Manufacturing Co. v. Raja Prosad, (1909) I.L.R. 36 Cal. 960 and Manian Patter v. Madras Railway Company, (1906)"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::17152-19097",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::18649-20635",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::21635-23712",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-26aa2adfaf277f30",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::24850-26876",
+          "link_evidence": {
+            "document_id": "sc-26aa2adfaf277f30",
+            "offset_start": 2944,
+            "offset_end": 3464,
+            "exact_text": "of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the I"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::26441-28386",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-2438a5933b0f5db1",
+          "relation": "cites_case",
+          "target_document": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::27923-30002",
+          "link_evidence": {
+            "document_id": "sc-2438a5933b0f5db1",
+            "offset_start": 56232,
+            "offset_end": 56752,
+            "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+          },
+          "definition_evidence": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "method": "hybrid",
+      "filters": {
+        "court": "Supreme Court of India",
+        "document_type": null,
+        "decision_date_to": null
+      },
+      "graph_off": {
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.5
+      },
+      "graph_on": {
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.3333
+      },
+      "passages_added": [
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::0-2176",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::1654-3754",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::3260-5476",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::4983-7120",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::6679-8626",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::8203-10258",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::9794-11891",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::11374-13484",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::13037-15126",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::14595-16671",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        },
+        {
+          "query_trigger_document": "sc-abaf0e20b5b849c1",
+          "relation": "cites_case",
+          "target_document": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::16209-18239",
+          "link_evidence": {
+            "document_id": "sc-abaf0e20b5b849c1",
+            "offset_start": 12857,
+            "offset_end": 13377,
+            "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+          },
+          "definition_evidence": null
+        }
+      ]
+    }
+  ],
+  "means": {
+    "recall_at_5_graph_off": 1.0,
+    "recall_at_5_graph_on": 1.0,
+    "mrr_at_5_graph_off": 0.6111,
+    "mrr_at_5_graph_on": 0.5111
+  }
+}

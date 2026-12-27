@@ -1,0 +1,672 @@
+{
+  "nodes": [
+    {
+      "id": "doc:sc-2438a5933b0f5db1",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "court": "Supreme Court of India",
+      "decision_date": "2003-04-17"
+    },
+    {
+      "id": "doc:sc-26aa2adfaf277f30",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Maula Bux vs Union Of India (Uoi)",
+      "court": "Supreme Court of India",
+      "decision_date": "1969-08-19"
+    },
+    {
+      "id": "doc:sc-796c056cd27c4167",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Fateh Chand vs Balkishan Das",
+      "court": "Supreme Court of India",
+      "decision_date": "1963-01-15"
+    },
+    {
+      "id": "doc:sc-7e4e483983b04ca5",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Maula Bux vs Union Of India",
+      "court": "Supreme Court of India",
+      "decision_date": "1969-08-19"
+    },
+    {
+      "id": "doc:sc-8fcec41b4f558d04",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+      "court": "Supreme Court of India",
+      "decision_date": "1953-11-16"
+    },
+    {
+      "id": "doc:sc-a2ed0c333c005b26",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+      "court": "Supreme Court of India",
+      "decision_date": "2015-01-09"
+    },
+    {
+      "id": "doc:sc-abaf0e20b5b849c1",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+      "court": "Supreme Court of India",
+      "decision_date": "2021-03-10"
+    },
+    {
+      "id": "doc:sc-b054af6aaabcea54",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Pushpendra Kumar Sinha vs The State Of Jharkhand",
+      "court": "Supreme Court of India",
+      "decision_date": "2022-08-24"
+    },
+    {
+      "id": "doc:sc-c42275c1de924a19",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Shantaben vs National Power Transport",
+      "court": "Supreme Court of India",
+      "decision_date": "2019-03-06"
+    },
+    {
+      "id": "doc:sc-d49d61fc4803b680",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+      "court": "Supreme Court of India",
+      "decision_date": "2004-01-05"
+    },
+    {
+      "id": "doc:sc-f779aac6b4d00d4a",
+      "kind": "document",
+      "document_type": "judgment",
+      "title": "Khardah Company Ltd vs Raymon & Co. (India) Private, Ltd",
+      "court": "Supreme Court of India",
+      "decision_date": "1962-05-04"
+    },
+    {
+      "id": "doc:statute-arbitration-extract",
+      "kind": "document",
+      "document_type": "statutory_extract",
+      "title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+      "court": null,
+      "decision_date": null
+    },
+    {
+      "id": "doc:statute-contract-extract",
+      "kind": "document",
+      "document_type": "statutory_extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "court": null,
+      "decision_date": null
+    },
+    {
+      "id": "doc:statute-limitation-extract",
+      "kind": "document",
+      "document_type": "statutory_extract",
+      "title": "Limitation Act, 1963 - supplied page 10",
+      "court": null,
+      "decision_date": null
+    },
+    {
+      "id": "section:contract:70",
+      "kind": "section",
+      "act": "contract",
+      "number": "70"
+    },
+    {
+      "id": "section:contract:71",
+      "kind": "section",
+      "act": "contract",
+      "number": "71"
+    },
+    {
+      "id": "section:contract:72",
+      "kind": "section",
+      "act": "contract",
+      "number": "72"
+    },
+    {
+      "id": "section:contract:73",
+      "kind": "section",
+      "act": "contract",
+      "number": "73"
+    },
+    {
+      "id": "section:contract:1",
+      "kind": "section",
+      "act": "contract",
+      "number": "1"
+    },
+    {
+      "id": "section:contract:2",
+      "kind": "section",
+      "act": "contract",
+      "number": "2"
+    },
+    {
+      "id": "section:contract:74",
+      "kind": "section",
+      "act": "contract",
+      "number": "74"
+    },
+    {
+      "id": "section:contract:3",
+      "kind": "section",
+      "act": "contract",
+      "number": "3"
+    },
+    {
+      "id": "section:contract:75",
+      "kind": "section",
+      "act": "contract",
+      "number": "75"
+    },
+    {
+      "id": "section:arbitration:3",
+      "kind": "section",
+      "act": "arbitration",
+      "number": "3"
+    },
+    {
+      "id": "section:arbitration:4",
+      "kind": "section",
+      "act": "arbitration",
+      "number": "4"
+    },
+    {
+      "id": "section:arbitration:5",
+      "kind": "section",
+      "act": "arbitration",
+      "number": "5"
+    },
+    {
+      "id": "section:arbitration:6",
+      "kind": "section",
+      "act": "arbitration",
+      "number": "6"
+    },
+    {
+      "id": "section:arbitration:7",
+      "kind": "section",
+      "act": "arbitration",
+      "number": "7"
+    },
+    {
+      "id": "section:arbitration:1",
+      "kind": "section",
+      "act": "arbitration",
+      "number": "1"
+    },
+    {
+      "id": "section:arbitration:8",
+      "kind": "section",
+      "act": "arbitration",
+      "number": "8"
+    },
+    {
+      "id": "section:arbitration:2",
+      "kind": "section",
+      "act": "arbitration",
+      "number": "2"
+    },
+    {
+      "id": "section:limitation:18",
+      "kind": "section",
+      "act": "limitation",
+      "number": "18"
+    },
+    {
+      "id": "section:limitation:19",
+      "kind": "section",
+      "act": "limitation",
+      "number": "19"
+    }
+  ],
+  "edges": [
+    {
+      "source": "section:contract:70",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 448,
+        "offset_end": 541,
+        "exact_text": "70.Obligation of person enjoying benefit of non-gratuitous act.—Where a person lawfully does"
+      }
+    },
+    {
+      "source": "section:contract:71",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 1088,
+        "offset_end": 1183,
+        "exact_text": "71.Responsibility of finder of goods.—A person who finds goods belonging to another, and takes"
+      }
+    },
+    {
+      "source": "section:contract:72",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 1260,
+        "offset_end": 1347,
+        "exact_text": "72. Liability of person to whom money is paid, or thing delivered, by mistake or under"
+      }
+    },
+    {
+      "source": "section:contract:73",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 1996,
+        "offset_end": 2086,
+        "exact_text": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been"
+      }
+    },
+    {
+      "source": "section:contract:1",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 3159,
+        "offset_end": 3342,
+        "exact_text": "1. As to suits by minors under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882"
+      }
+    },
+    {
+      "source": "section:contract:2",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 3365,
+        "offset_end": 3396,
+        "exact_text": "2. See ss. 151 and 152, infra."
+      }
+    },
+    {
+      "source": "section:contract:74",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 11960,
+        "offset_end": 12052,
+        "exact_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has"
+      }
+    },
+    {
+      "source": "section:contract:1",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 13908,
+        "offset_end": 14034,
+        "exact_text": "1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74."
+      }
+    },
+    {
+      "source": "section:contract:2",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 14035,
+        "offset_end": 14089,
+        "exact_text": "2. Subs. by the A.O. 1937, for “Government of India”."
+      }
+    },
+    {
+      "source": "section:contract:3",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 14090,
+        "offset_end": 14146,
+        "exact_text": "3. Subs. by the A.O. 1950, for “Provincial Government”."
+      }
+    },
+    {
+      "source": "section:contract:75",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 15444,
+        "offset_end": 15535,
+        "exact_text": "75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully"
+      }
+    },
+    {
+      "source": "section:contract:1",
+      "relation": "defined_in",
+      "target": "doc:statute-contract-extract",
+      "evidence": {
+        "document_id": "statute-contract-extract",
+        "offset_start": 17515,
+        "offset_end": 17607,
+        "exact_text": "1. Added by Act 6 of 1899, s. 4."
+      }
+    },
+    {
+      "source": "section:arbitration:3",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 591,
+        "offset_end": 674,
+        "exact_text": "3. Receipt of written communications.—(1) Unless otherwise agreed by the parties,—"
+      }
+    },
+    {
+      "source": "section:arbitration:4",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 1415,
+        "offset_end": 1469,
+        "exact_text": "4. Waiver of right to object.—A party who knows that—"
+      }
+    },
+    {
+      "source": "section:arbitration:5",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 1880,
+        "offset_end": 1976,
+        "exact_text": "5. Extent of judicial intervention.—Notwithstanding anything contained in any other law for the"
+      }
+    },
+    {
+      "source": "section:arbitration:6",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 2111,
+        "offset_end": 2209,
+        "exact_text": "6. Administrative assistance.—In order to facilitate the conduct of the arbitral proceedings, the"
+      }
+    },
+    {
+      "source": "section:arbitration:7",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 2393,
+        "offset_end": 2487,
+        "exact_text": "7. Arbitration agreement.—(1) In this Part, “arbitration agreement” means an agreement by the"
+      }
+    },
+    {
+      "source": "section:arbitration:1",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 3134,
+        "offset_end": 3190,
+        "exact_text": "1. Ins. by Act 3 of 2016, s. 3 (w. e. f. 23-10-2015)."
+      }
+    },
+    {
+      "source": "section:arbitration:8",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 3587,
+        "offset_end": 3677,
+        "exact_text": "8. Power to refer parties to arbitration where there is an arbitration agreement.—1[(1) A"
+      }
+    },
+    {
+      "source": "section:arbitration:1",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 6626,
+        "offset_end": 6704,
+        "exact_text": "1. Subs. by Act 3 of 2016, s. 4, for sub-section (1) (w. e. f. 23-10-2015)."
+      }
+    },
+    {
+      "source": "section:arbitration:2",
+      "relation": "defined_in",
+      "target": "doc:statute-arbitration-extract",
+      "evidence": {
+        "document_id": "statute-arbitration-extract",
+        "offset_start": 6705,
+        "offset_end": 6749,
+        "exact_text": "2. Ins. by s. 4, ibid. (w.e.f. 23-10-2015)."
+      }
+    },
+    {
+      "source": "section:limitation:18",
+      "relation": "defined_in",
+      "target": "doc:statute-limitation-extract",
+      "evidence": {
+        "document_id": "statute-limitation-extract",
+        "offset_start": 1708,
+        "offset_end": 1800,
+        "exact_text": "18. Effect of acknowledgment in writing.—(1) Where, before the expiration of the prescribed"
+      }
+    },
+    {
+      "source": "section:limitation:19",
+      "relation": "defined_in",
+      "target": "doc:statute-limitation-extract",
+      "evidence": {
+        "document_id": "statute-limitation-extract",
+        "offset_start": 3149,
+        "offset_end": 3244,
+        "exact_text": "19. Effect of payment on account of debt or of interest on legacy.—Where payment on account of"
+      }
+    },
+    {
+      "source": "doc:sc-2438a5933b0f5db1",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 48457,
+        "offset_end": 48677,
+        "exact_text": "earned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the los"
+      }
+    },
+    {
+      "source": "doc:sc-2438a5933b0f5db1",
+      "relation": "cites_section",
+      "target": "section:contract:73",
+      "evidence": {
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 56221,
+        "offset_end": 56441,
+        "exact_text": "ay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and"
+      }
+    },
+    {
+      "source": "doc:sc-2438a5933b0f5db1",
+      "relation": "cites_section",
+      "target": "section:contract:70",
+      "evidence": {
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 63547,
+        "offset_end": 63767,
+        "exact_text": "eld by this Court that forfeiture of earnest money under a contract for sale of property does not fall within Section 70 of the Contract Act, if the amount is reasonable, because the forfeiture of a reasonable sum paid a"
+      }
+    },
+    {
+      "source": "doc:sc-26aa2adfaf277f30",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-26aa2adfaf277f30",
+        "offset_start": 2989,
+        "offset_end": 3209,
+        "exact_text": "posited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh"
+      }
+    },
+    {
+      "source": "doc:sc-796c056cd27c4167",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-796c056cd27c4167",
+        "offset_start": 22977,
+        "offset_end": 23197,
+        "exact_text": "deemed cancelled. The covenant for forfeiture of Rs. 24,000/- is manifestly a stipulation by way of penalty. Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the"
+      }
+    },
+    {
+      "source": "doc:sc-7e4e483983b04ca5",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-7e4e483983b04ca5",
+        "offset_start": 10186,
+        "offset_end": 10406,
+        "exact_text": "security for guaranteeing due performance of the contracts.Such deposits cannot be regarded as earnest money. Section 74 of the Contract Act provides: \"When a contract has been broken, if a sum is named in the contract a"
+      }
+    },
+    {
+      "source": "doc:sc-a2ed0c333c005b26",
+      "relation": "cites_section",
+      "target": "section:contract:74",
+      "evidence": {
+        "document_id": "sc-a2ed0c333c005b26",
+        "offset_start": 32987,
+        "offset_end": 33207,
+        "exact_text": "ing of the Division Bench on this aspect is hereby reversed.  30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the prope"
+      }
+    },
+    {
+      "source": "doc:sc-a2ed0c333c005b26",
+      "relation": "cites_section",
+      "target": "section:contract:73",
+      "evidence": {
+        "document_id": "sc-a2ed0c333c005b26",
+        "offset_start": 35942,
+        "offset_end": 36162,
+        "exact_text": "Contract Act, 1872 which reads \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract and compensati"
+      }
+    },
+    {
+      "source": "doc:sc-abaf0e20b5b849c1",
+      "relation": "cites_section",
+      "target": "section:arbitration:8",
+      "evidence": {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "offset_start": 8048,
+        "offset_end": 8268,
+        "exact_text": "C.A. No. 791 / 2021 decided on 02.03.2021.  Some of these provisions have been held to be mandatory, such as Sections 8 and 34(3); while others like Section 34(6) have been held to be directory2.  8. Contemporaneous wit"
+      }
+    },
+    {
+      "source": "doc:sc-abaf0e20b5b849c1",
+      "relation": "cites_section",
+      "target": "section:arbitration:7",
+      "evidence": {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "offset_start": 24366,
+        "offset_end": 24586,
+        "exact_text": "ion 11(9) of the 1996 Act. 11 (2005) 8 SCC 618.  decide whether there is an arbitration agreement in terms of Section 7, before exercising the default power for making the appointment of the arbitrator. The scope of powe"
+      }
+    },
+    {
+      "source": "doc:sc-2438a5933b0f5db1",
+      "relation": "cites_case",
+      "target": "doc:sc-796c056cd27c4167",
+      "evidence": {
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 56232,
+        "offset_end": 56752,
+        "exact_text": "ed damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 231]. Relevant par"
+      }
+    },
+    {
+      "source": "doc:sc-26aa2adfaf277f30",
+      "relation": "cites_case",
+      "target": "doc:sc-796c056cd27c4167",
+      "evidence": {
+        "document_id": "sc-26aa2adfaf277f30",
+        "offset_start": 2944,
+        "offset_end": 3464,
+        "exact_text": "of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the I"
+      }
+    },
+    {
+      "source": "doc:sc-7e4e483983b04ca5",
+      "relation": "cites_case",
+      "target": "doc:sc-796c056cd27c4167",
+      "evidence": {
+        "document_id": "sc-7e4e483983b04ca5",
+        "offset_start": 2287,
+        "offset_end": 2807,
+        "exact_text": "the contract the party in breach has undertaken to pay a sum of money or to forfeit a sum of money which he has already paid to the party complaining of a breach of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayachi,  (1913) LL.R. 38 Mad. 178, Singer Manufacturing Co. v. Raja Prosad, (1909) I.L.R. 36 Cal. 960 and Manian Patter v. Madras Railway Company, (1906)"
+      }
+    },
+    {
+      "source": "doc:sc-a2ed0c333c005b26",
+      "relation": "cites_case",
+      "target": "doc:sc-796c056cd27c4167",
+      "evidence": {
+        "document_id": "sc-a2ed0c333c005b26",
+        "offset_start": 36210,
+        "offset_end": 36730,
+        "exact_text": "non-fulfillment of a contract after such party rightfully rescinds such contract. It is important to note that like Sections 73 and 75, compensation is payable for breach of contract under Section 74 only where damage or loss is caused by such breach.  34. In Fateh Chand v. Balkishan Das, 1964 SCR (1) 515, this Court held: \"The section is clearly an attempt to eliminate the somewhat elaborate refinements made under the English common law in distinguishing between stipulations providing for payment of liquidated dam"
+      }
+    },
+    {
+      "source": "doc:sc-a2ed0c333c005b26",
+      "relation": "cites_case",
+      "target": "doc:sc-d49d61fc4803b680",
+      "evidence": {
+        "document_id": "sc-a2ed0c333c005b26",
+        "offset_start": 1179,
+        "offset_end": 1699,
+        "exact_text": "Scheduled Bank as \"good for payment for three months\" in favour of the Delhi Development Authority. If the earnest money is not paid, the auction held in respect of that plot will be cancelled. (iii) The highest bid shall be subject to the acceptance of Vice-Chairman, DDA or such other officer(s) as may be authorized by him on his behalf. The highest bid may be rejected without assigning any reason. (iv) In case of default, breach or non-compliance of any of the terms and conditions of the auction or mis -represen"
+      }
+    },
+    {
+      "source": "doc:sc-abaf0e20b5b849c1",
+      "relation": "cites_case",
+      "target": "doc:sc-d49d61fc4803b680",
+      "evidence": {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "offset_start": 12857,
+        "offset_end": 13377,
+        "exact_text": "ntive disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4 wherein it was held that Section 37(3) of the 1940 Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have commenced when one party to the arbitration agreement serves on the other par"
+      }
+    },
+    {
+      "source": "doc:sc-b054af6aaabcea54",
+      "relation": "cites_case",
+      "target": "doc:sc-d49d61fc4803b680",
+      "evidence": {
+        "document_id": "sc-b054af6aaabcea54",
+        "offset_start": 1341,
+        "offset_end": 1861,
+        "exact_text": "m 07.12.2004. During his tenure as EE, one Ramjee Power Construction Limited (hereinafter “RPCL”) was awarded a contract of work under APDRP vide work order dated 27.01.2005. On account of delay in execution of the work and to resolve the said issue, the then Chairman JSEB, Mr. Shivendu, convened a meeting on  21.12.2006, wherein he orally instructed Mr. R.P. Agarwal, the then Chief Engineer (“CE”), to place the agenda for next board  meeting for termination of the contract of M/s RPCL. Prior to convening of the ne"
+      }
+    }
+  ]
+}

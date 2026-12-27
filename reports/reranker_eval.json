@@ -1,0 +1,530 @@
+{
+  "labelled_rows": 63,
+  "validation_families": [
+    "family-8222d07868ebbbaa",
+    "family-8af613e8043afb21"
+  ],
+  "validation_questions": [
+    "QT03",
+    "QT07",
+    "QT08"
+  ],
+  "selected": {
+    "hard_negatives": {
+      "C": 0.01,
+      "val_mrr_at_5": 0.4167
+    },
+    "easy_negatives": {
+      "C": 0.01,
+      "val_mrr_at_5": 0.75
+    }
+  },
+  "selection_metric": "MRR@5 averaged over held-out validation questions",
+  "pool_size": 20,
+  "public_eval": {
+    "hybrid": {
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_documents": [
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30"
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333,
+          "top5_documents": [
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "top5_documents": [
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-ab2a746e4d3deaf9"
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "sc-4c4284c9c3e39208",
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-d49d61fc4803b680",
+            "sc-d49d61fc4803b680"
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_documents": [
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1"
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-03d72be4fab2889e"
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_documents": [
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6"
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract"
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9"
+          ]
+        }
+      ],
+      "mean_recall_at_5": 0.9,
+      "mean_mrr_at_5": 0.6083
+    },
+    "hard_negatives": {
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_documents": [
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "sc-efbf193a24e75f12",
+            "sc-2438a5933b0f5db1",
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9"
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-f779aac6b4d00d4a",
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1",
+            "sc-f779aac6b4d00d4a",
+            "sc-abaf0e20b5b849c1",
+            "sc-ab2a746e4d3deaf9"
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "sc-8fcec41b4f558d04",
+            "sc-2b81e6d39b3451b3",
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-03d72be4fab2889e"
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333,
+          "top5_documents": [
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6"
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-arbitration-extract",
+            "statute-contract-extract",
+            "statute-contract-extract"
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ]
+        }
+      ],
+      "mean_recall_at_5": 0.4,
+      "mean_mrr_at_5": 0.2833
+    },
+    "easy_negatives": {
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-26aa2adfaf277f30",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_documents": [
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "top5_documents": [
+            "sc-f779aac6b4d00d4a",
+            "sc-f779aac6b4d00d4a",
+            "sc-d49d61fc4803b680",
+            "sc-4c4284c9c3e39208",
+            "sc-f779aac6b4d00d4a"
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-f779aac6b4d00d4a",
+            "sc-abaf0e20b5b849c1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1"
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "sc-8fcec41b4f558d04",
+            "sc-2b81e6d39b3451b3",
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-9d4b1622c4a5b360"
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333,
+          "top5_documents": [
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6"
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_documents": [
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-arbitration-extract",
+            "statute-arbitration-extract",
+            "statute-contract-extract"
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9",
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680"
+          ]
+        }
+      ],
+      "mean_recall_at_5": 0.5,
+      "mean_mrr_at_5": 0.2583
+    },
+    "untrained_cosine": {
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.2,
+          "top5_documents": [
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167"
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "top5_documents": [
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9"
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "sc-4c4284c9c3e39208",
+            "sc-4c4284c9c3e39208",
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-d49d61fc4803b680"
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_documents": [
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-f779aac6b4d00d4a",
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1"
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-9d4b1622c4a5b360",
+            "sc-d49d61fc4803b680"
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333,
+          "top5_documents": [
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6"
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_documents": [
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract"
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_documents": [
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9",
+            "sc-e33527bc07342672"
+          ]
+        }
+      ],
+      "mean_recall_at_5": 0.8,
+      "mean_mrr_at_5": 0.5283
+    }
+  }
+}
